@@ -1,0 +1,54 @@
+body {
+  background-color: #121212;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-self: center;
+  align-items: center;
+  height: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15 px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  margin: 10% 20%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+input, select, button {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  font-size: 16px;
+}
+
+input, select {
+  background-color: #2c2c2c;
+  color: white;
+}
+
+button {
+  background-color: #0381fe;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #4caf50;
+}
